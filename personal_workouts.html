@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bronx Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+       
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+.navbar nav a.signup {
+    font-weight: bold;
+}
+
+
+.trainer-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    gap: 60px;
+}
+
+.trainer-content {
+    max-width: 550px;
+}
+
+.trainer-content h1 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.trainer-content h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.trainer-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.trainer-content button {
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: #ff0000;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.trainer-content button:hover {
+    opacity: 0.9;
+}
+
+
+.trainer-image img {
+    width: 420px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+@media (max-width: 992px) {
+    .trainer-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .trainer-image img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        margin: 0 10px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+
+.trainer-section {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.trainer-image {
+    flex: 1;
+}
+
+.trainer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.trainer-content {
+    flex: 1;
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.trainer-content h1 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.trainer-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ddd;
+    margin-bottom: 25px;
+    max-width: 420px;
+}
+
+.trainer-content button {
+    width: fit-content;
+    padding: 14px 30px;
+    background: red;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.trainer-content button:hover {
+    opacity: 0.9;
+}
+
+
+@media (max-width: 900px) {
+    .trainer-section {
+        flex-direction: column;
+    }
+
+    .trainer-content {
+        padding: 60px 30px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .trainer-content p {
+        max-width: 100%;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+
+.trainer-section {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.trainer-content {
+    flex: 1;
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.trainer-content h1 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.trainer-content p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ddd;
+    margin-bottom: 25px;
+    max-width: 420px;
+}
+
+.trainer-content button {
+    width: fit-content;
+    padding: 14px 32px;
+    background: red;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.trainer-content button:hover {
+    opacity: 0.9;
+}
+
+
+.trainer-image {
+    flex: 1;
+}
+
+.trainer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+@media (max-width: 900px) {
+    .trainer-section {
+        flex-direction: column-reverse;
+    }
+
+    .trainer-content {
+        padding: 60px 30px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .trainer-content p {
+        max-width: 100%;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.cta-section {
+    min-height: 100vh;
+    background: #fff;
+    display: flex;
+    align-items: center;
+}
+
+
+.cta-content {
+    padding-left: 150px;
+}
+
+
+.cta-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+
+.cta-btn {
+    display: inline-block;
+    padding: 18px 45px;
+    background: red;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #ff2a2a;
+}
+
+
+@media (max-width: 992px) {
+    .cta-content {
+        padding-left: 80px;
+    }
+
+    .cta-content h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cta-section {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .cta-content {
+        padding-left: 0;
+    }
+
+    .cta-content h1 {
+        font-size: 32px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 100px 150px;
+}
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.footer-box h3 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+
+.social-icons {
+    margin-top: 40px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    margin-right: 25px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+
+@media (max-width: 992px) {
+    .footer {
+        padding: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .footer {
+        padding: 60px 30px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Bronx Club</div>
+
+           
+          <input type="checkbox" id="menu-toggle" />
+
+           
+           <label for="menu-toggle" class="menu-icon">
+            <span></span>
+              <span></span>
+             <span></span>
+            </label>
+
+      
+       <nav class="nav-links">
+         <a href="classes.html">classes</a>
+         <a href="personal_workouts.html">Personal Workouts</a>
+         <a href="prices&plans.html">Prices & Plans</a>
+          <a href="schedule.html">Schedule</a>
+           <a href="signup.html">Sign Up</a>
+        </nav>
+   </header>
+
+    
+    <section class="trainer-section">
+        <div class="trainer-content">
+            <h1>PERSONAL TRAINERS</h1>
+
+            <h2>MATTHEW HERON</h2>
+
+            <p>
+                Mathew is the expert to talk to if your fitness goal is to lose
+                weight or tone up. Working clients through high-intensity workouts
+                and tailored fitness plans, Matt doesn’t take no for an answer
+                when it comes to your goals.
+            </p>
+
+            <p>
+                With a background in sports psychology and physical therapy,
+                Matt understands how the mind and body need to work together
+                for you to achieve success.
+            </p>
+
+            <button>SCHEDULE WORKOUT</button>
+        </div>
+
+        <div class="trainer-image">
+            <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=981,fit=crop/bronxltdlm/image-dJoxxl2l8xSklknN.png"
+                 alt="Personal Trainer">
+        </div>
+    </section>
+    <section class="trainer-section">
+
+    
+    <div class="trainer-image">
+        <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=981,fit=crop/bronxltdlm/image-mk3NNlwvnXi4B89z.png"
+             alt="Boxing Trainer">
+    </div>
+
+    
+    <div class="trainer-content">
+        <h1>JOHN HEERON</h1>
+
+        <p>
+            Whether you're new to boxing or a seasoned fighter, John can
+            teach you a thing or two about keeping fit for the ring and
+            understanding your opponent.
+        </p>
+
+        <p>
+            While he comes from the world of professional boxing, John takes a
+            holistic approach to fitness, and is just as likely to throw you into
+            a yoga class as he is to throw you around the boxing ring.
+        </p>
+
+        <button>SCHEDULE WORKOUT</button>
+    </div>
+
+</section>
+
+
+<section class="trainer-section">
+
+    
+    <div class="trainer-content">
+        <h1>INNA GEBROW</h1>
+
+        <p>
+            Are you looking to improve your and joint strength? Then you
+            should get in touch with Inna for a consultation.
+        </p>
+
+        <p>
+            A highly trained instructor for both yoga and pilates, Inna can help
+            you better understand your own body, and will help guide you
+            towards your goals in a way that works with your body instead of
+            against it.
+        </p>
+
+        <button>SCHEDULE WORKOUT</button>
+    </div>
+
+   
+    <div class="trainer-image">
+        <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=981,fit=crop/bronxltdlm/image-mv0MMLwnGau3koxM.png"
+             alt="Yoga Trainer">
+    </div>
+
+</section>
+
+<section class="cta-section">
+    <div class="cta-content">
+        <h1>ARE YOU READY FOR CHANGES?</h1>
+        <a href="#" class="cta-btn">MAKE IT HAPPEN</a>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+
+        
+        <div class="footer-box">
+            <h3>WORKING HOURS</h3>
+
+            <p>Monday – Friday 5:00 AM – 12:00 AM</p>
+            <p>Sunday – Saturday 8:00 AM – 10:00 PM</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>ADDRESS</h3>
+
+            <p>
+                661 Sulphur Springs Ave.<br>
+                Bronx, NY 10465
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+
+</body>
+</html>

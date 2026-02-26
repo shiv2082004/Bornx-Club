@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bronx Club – Prices & Plans</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+
+.navbar {
+    width: 100%;
+    padding: 25px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+}
+
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-icon span {
+    height: 3px;
+    width: 26px;
+    background: #fff;
+    margin: 4px 0;
+    display: block;
+}
+
+
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 20px 40px;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #000;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        display: none;
+        z-index: 999;
+    }
+
+    .nav-links a {
+        margin: 15px 0;
+        font-size: 16px;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px 25px;
+    }
+}
+
+
+
+.prices{
+    padding:120px 80px;
+}
+
+.prices h1{
+    font-size:64px;
+    font-weight:800;
+    margin-bottom:120px;
+}
+
+
+.plans{
+    display:flex;
+    justify-content:space-between;
+    gap:100px;
+}
+
+.plan{
+    width:45%;
+}
+
+.plan-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    margin-bottom:40px;
+}
+
+.plan h2{
+    font-size:42px;
+    font-weight:800;
+}
+
+.price{
+    font-size:36px;
+    font-weight:700;
+}
+
+.included{
+    font-size:14px;
+    margin-bottom:20px;
+    opacity:0.9;
+}
+
+.plan ul{
+    list-style:none;
+}
+
+.plan ul li{
+    font-size:16px;
+    margin-bottom:14px;
+}
+
+
+@media (max-width: 900px){
+    .prices{
+        padding:80px 40px;
+    }
+
+    .prices h1{
+        font-size:48px;
+        margin-bottom:80px;
+    }
+
+    .plans{
+        flex-direction:column;
+        gap:80px;
+    }
+
+    .plan{
+        width:100%;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.cta-section {
+    min-height: 100vh;
+    background: #fff;
+    display: flex;
+    align-items: center;
+}
+
+
+.cta-content {
+    padding-left: 150px;
+}
+
+
+.cta-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+
+.cta-btn {
+    display: inline-block;
+    padding: 18px 45px;
+    background: red;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #ff2a2a;
+}
+
+
+@media (max-width: 992px) {
+    .cta-content {
+        padding-left: 80px;
+    }
+
+    .cta-content h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cta-section {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .cta-content {
+        padding-left: 0;
+    }
+
+    .cta-content h1 {
+        font-size: 32px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 100px 150px;
+}
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.footer-box h3 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+
+.social-icons {
+    margin-top: 40px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    margin-right: 25px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+
+@media (max-width: 992px) {
+    .footer {
+        padding: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .footer {
+        padding: 60px 30px;
+    }
+}
+
+@media (max-width: 992px) {
+  .menu-icon {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #000;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+  }
+
+  .nav-links a {
+    margin: 15px 0;
+    font-size: 16px;
+  }
+
+  
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+</style>
+</head>
+
+<body>
+
+
+ <header class="navbar">
+    <div class="logo">Bronx Club</div>
+
+    
+    <input type="checkbox" id="menu-toggle">
+
+    
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    
+    <nav class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="personal_workouts.html">Personal Workouts</a>
+        <a href="prices&plans.html">Prices & Plans</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+
+
+
+
+<section class="prices">
+    <h1>PRICES &amp; PLANS</h1>
+
+    <div class="plans">
+
+        
+        <div class="plan">
+            <div class="plan-header">
+                <h2>BASIC</h2>
+                <div class="price">30$</div>
+            </div>
+
+            <div class="included">INCLUDED:</div>
+            <ul>
+                <li>• 2x group workouts of your choice</li>
+                <li>• Unlimited gym access</li>
+                <li>• Personal workout</li>
+            </ul>
+        </div>
+
+       
+        <div class="plan">
+            <div class="plan-header">
+                <h2>UNLIMITED</h2>
+                <div class="price">50$</div>
+            </div>
+
+            <div class="included">INCLUDED:</div>
+            <ul>
+                <li>• Unlimited group workouts of your choice</li>
+                <li>• Unlimited gym access</li>
+                <li>• 3x personal workouts</li>
+                <li>• Personal nutrition plan</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+<section class="cta-section">
+    <div class="cta-content">
+        <h1>ARE YOU READY FOR CHANGES?</h1>
+        <a href="#" class="cta-btn">MAKE IT HAPPEN</a>
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+
+        
+        <div class="footer-box">
+            <h3>WORKING HOURS</h3>
+
+            <p>Monday – Friday 5:00 AM – 12:00 AM</p>
+            <p>Sunday – Saturday 8:00 AM – 10:00 PM</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        
+        <div class="footer-box">
+            <h3>ADDRESS</h3>
+
+            <p>
+                661 Sulphur Springs Ave.<br>
+                Bronx, NY 10465
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

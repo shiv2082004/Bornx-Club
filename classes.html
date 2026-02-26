@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bronx Gym</title>
+    
+    <style>
+      
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #000;
+        color: #fff;
+      } 
+.navbar {
+    width: 100%;
+    padding: 25px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.menu-icon span {
+    height: 3px;
+    width: 26px;
+    background: #fff;
+    margin: 4px 0;
+    display: block;
+}
+
+
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 20px 40px;
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #000;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 0;
+        display: none;
+        z-index: 999;
+    }
+
+    .nav-links a {
+        margin: 15px 0;
+        font-size: 16px;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px 25px;
+    }
+}
+
+      
+      .page-title {
+        padding: 60px;
+      }
+      .page-title h1 {
+        font-size: 72px;
+        font-weight: 800;
+        letter-spacing: 2px;
+      } 
+      .classes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        padding: 0 60px 80px;
+      }
+      .class-card img {
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+      }
+      .class-card h3 {
+        margin-top: 15px;
+        font-size: 22px;
+        font-weight: 700;
+      } 
+      @media (max-width: 900px) {
+        header {
+          flex-direction: column;
+          gap: 15px;
+        }
+        nav a {
+          margin: 0 15px;
+        }
+        .page-title h1 {
+          font-size: 48px;
+        }
+        .classes {
+          grid-template-columns: 1fr;
+          gap: 50px;
+        }
+      } 
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #000;
+        color: #fff;
+      } 
+      .classes-section {
+        padding: 80px 60px;
+      }
+      .classes-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 90px 120px;
+      }
+      .class-item img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+      }
+      .class-item h3 {
+        margin-top: 15px;
+        font-size: 22px;
+        font-weight: 700;
+        text-decoration: underline;
+      } 
+      @media (max-width: 900px) {
+        .classes-section {
+          padding: 50px 30px;
+        }
+        .classes-grid {
+          grid-template-columns: 1fr;
+          gap: 60px;
+        }
+        .class-item img {
+          height: 260px;
+        }
+      } 
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #000;
+        color: #fff;
+      } 
+      .strength-section {
+        padding: 80px 60px 120px;
+      }
+      .strength-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 140px;
+        align-items: start;
+      } 
+      .strength-card img {
+        width: 100%;
+        height: 360px;
+        object-fit: cover;
+        display: block;
+      }
+      .strength-card h3 {
+        margin-top: 18px;
+        font-size: 26px;
+        font-weight: 700;
+        text-decoration: underline;
+      } 
+      @media (max-width: 900px) {
+        .strength-section {
+          padding: 60px 30px;
+        }
+        .strength-grid {
+          grid-template-columns: 1fr;
+          gap: 70px;
+        }
+        .strength-card img {
+          height: 280px;
+        }
+      }
+
+      
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.cta-section {
+    min-height: 100vh;
+    background: #fff;
+    display: flex;
+    align-items: center;
+}
+
+
+.cta-content {
+    padding-left: 150px;
+}
+
+
+.cta-content h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #000;
+    margin-bottom: 35px;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 18px 45px;
+    background: red;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #ff2a2a;
+}
+
+
+@media (max-width: 992px) {
+    .cta-content {
+        padding-left: 80px;
+    }
+
+    .cta-content h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cta-section {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .cta-content {
+        padding-left: 0;
+    }
+
+    .cta-content h1 {
+        font-size: 32px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.footer {
+    background: #000;
+    color: #fff;
+    padding: 100px 150px;
+}
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+.footer-box h3 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+
+.social-icons {
+    margin-top: 40px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 20px;
+    margin-right: 25px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+
+@media (max-width: 992px) {
+    .footer {
+        padding: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .footer {
+        padding: 60px 30px;
+    }
+}
+
+
+@media (max-width: 992px) {
+  .menu-icon {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #000;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+  }
+
+  .nav-links a {
+    margin: 15px 0;
+    font-size: 16px;
+  }
+
+  
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+
+
+    </style>
+  </head>
+  <body>
+    
+     
+    <header class="navbar">
+    <div class="logo">Bronx Club</div>
+
+    
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    
+    <nav class="nav-links">
+        <a href="classes.html">Classes</a>
+        <a href="personal_workouts.html">Personal Workouts</a>
+        <a href="prices&plans.html">Prices & Plans</a>
+        <a href="schedule.">Schedule</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+   
+    
+    <section class="page-title"><h1>CLASSES</h1></section>
+    
+    <section class="classes">
+      <div class="class-card">
+        <img
+          src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=720,fit=crop/bronxltdlm/Rectangle-AMPJ7obDkMCEwjKm.png"
+          alt="Callanetics"
+        />
+        <h3>Callanetics</h3>
+      </div>
+      <div class="class-card">
+        <img
+          src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=720,fit=crop/bronxltdlm/Rectangle-dWj8XKyZe2iMWL9W.png"
+          alt="Air Yoga"
+        />
+        <h3>Air Yoga</h3>
+      </div>
+    </section>
+    <section class="classes-section">
+      <div class="classes-grid">
+        <div class="class-item">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=480,fit=crop/bronxltdlm/Rectangle-mkEkZVqonNU7bqoW.png"
+            alt="Sport Dances"
+          />
+          <h3>Sport Dances</h3>
+        </div>
+        <div class="class-item">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=480,fit=crop/bronxltdlm/Rectangle-ARqG6KL0nETlPKwl.png"
+            alt="Lifting"
+          />
+          <h3>Lifting</h3>
+        </div>
+        <div class="class-item">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=480,fit=crop/bronxltdlm/Rectangle-YZ4eyK8Jl0fByMb1.png"
+            alt="Cardio Boxing"
+          />
+          <h3>Cardio Boxing</h3>
+        </div>
+        <div class="class-item">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=480,fit=crop/bronxltdlm/img-dWj8XkjNleCgyZZD.png"
+            alt="Cardio"
+          />
+          <h3>Cardio</h3>
+        </div>
+      </div>
+    </section>
+    <section class="strength-section">
+      <div class="strength-grid">
+       
+        <div class="strength-card">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=480,fit=crop/bronxltdlm/Rectangle-dWj8XKOE5Kfnz9wZ.png"
+            alt="Press & Back"
+          />
+          <h3>Press & Back</h3>
+        </div>
+        
+        <div class="strength-card">
+          <img
+            src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=480,fit=crop/bronxltdlm/allef-vinicius-BQYl_VxaPoU-unsplash-YBB23kQOvkSr6vk0.jpg"
+            alt="Body Building"
+          />
+          <h3>Body Building</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-content">
+        <h1>ARE YOU READY FOR CHANGES?</h1>
+        <a href="#" class="cta-btn">MAKE IT HAPPEN</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        
+        <div class="footer-box">
+          <h3>WORKING HOURS</h3>
+          <p>Monday – Friday 5:00 AM – 12:00 AM</p>
+          <p>Sunday – Saturday 8:00 AM – 10:00 PM</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+       
+        <div class="footer-box">
+          <h3>ADDRESS</h3>
+          <p>
+            661 Sulphur Springs Ave.<br />
+            Bronx, NY 10465
+          </p>
+        </div>
+      </div>
+    </footer>
+
+
+  </body>
+</html>

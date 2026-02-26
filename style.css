@@ -1,0 +1,492 @@
+ /* GLOBAL */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      } /* HERO SECTION */
+      .hero {
+        height: 100vh;
+        background:
+          linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.2)),
+          url("https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/bronxltdlm/kulturistas-m7oWrM175eu7nJ9O.png")
+            no-repeat center right/cover;
+        position: relative;
+        color: white;
+      } /* NAVBAR */
+      header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 25px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 10;
+      }
+      .logo {
+        font-size: 22px;
+        font-weight: bold;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 14px;
+      } /* HERO CONTENT */
+      .hero-content {
+        position: absolute;
+        top: 50%;
+        left: 60px;
+        transform: translateY(-50%);
+        max-width: 600px;
+      }
+      .hero-content h1 {
+        font-size: 64px;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 20px;
+      }
+      .hero-content p {
+        color: #ccc;
+        margin-bottom: 30px;
+      }
+      .hero-content button {
+        background: red;
+        color: white;
+        border: none;
+        padding: 14px 28px;
+        font-weight: bold;
+        cursor: pointer;
+      } /* POPULAR CLASSES SECTION */
+      .popular {
+        background: #fff;
+        padding: 80px 60px;
+      }
+      .section-title {
+        font-size: 48px;
+        font-weight: 900;
+        margin-bottom: 50px;
+        color: #000;
+      } /* GRID */
+      .classes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 60px;
+      }
+      .class-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+      }
+      .class-card h3 {
+        margin-top: 15px;
+        font-size: 22px;
+        font-weight: bold;
+        color: #000;
+      } /* RESPONSIVE */
+      @media (max-width: 768px) {
+        header {
+          padding: 20px;
+        }
+        nav {
+          display: none;
+        }
+        .hero-content {
+          left: 20px;
+        }
+        .hero-content h1 {
+          font-size: 42px;
+        }
+        .popular {
+          padding: 40px 20px;
+        }
+        .section-title {
+          font-size: 32px;
+        }
+        .classes {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      } /* Button common */
+      .btn {
+        background: #ff0000;
+        color: #fff;
+        padding: 12px 28px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        text-transform: uppercase;
+      } /* Top Button Section */
+      .top-btn {
+        display: flex;
+        justify-content: center;
+        padding: 40px 0;
+      } /* About Section */
+      .about-section {
+        display: flex;
+        min-height: 100vh;
+        background: #000;
+        color: #fff;
+      } /* Left Content */
+      .about-content {
+        width: 50%;
+        padding: 80px 60px;
+      }
+      .about-content h1 {
+        font-size: 42px;
+        margin-bottom: 20px;
+      }
+      .about-content p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #ddd;
+        margin-bottom: 20px;
+      } /* Right Image */
+      .about-image {
+        width: 50%;
+        background: url("https://images.unsplash.com/photo-1599058917212-d750089bc07a")
+          no-repeat center;
+        background-size: cover;
+      } /* Responsive */
+      @media (max-width: 768px) {
+        .about-section {
+          flex-direction: column;
+        }
+        .about-content,
+        .about-image {
+          width: 100%;
+        }
+        .about-content {
+          padding: 40px 20px;
+        }
+        .about-content h1 {
+          font-size: 32px;
+        }
+        .about-image {
+          height: 400px;
+        }
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background-color: #000;
+      } /* Section */
+      .about-bronx {
+        display: flex;
+        min-height: 100vh;
+        background-color: #000;
+        color: #fff;
+      } /* Left Content */
+      .content {
+        flex: 1;
+        padding: 100px 80px;
+      }
+      .content h1 {
+        font-size: 48px;
+        font-weight: 800;
+        margin-bottom: 30px;
+      }
+      .content p {
+        font-size: 16px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        color: #e0e0e0;
+        max-width: 500px;
+      } /* Button */
+      .btn {
+        display: inline-block;
+        margin-top: 40px;
+        background-color: red;
+        color: #fff;
+        padding: 14px 40px;
+        text-decoration: none;
+        font-weight: bold;
+        letter-spacing: 1px;
+      } /* Right Image */
+      .image {
+        flex: 1;
+        background-image: url("https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1920,fit=crop/bronxltdlm/Group-ARqG6b9yLJfJvp17.png");
+        background-size: cover;
+        background-position: center;
+      } /* Responsive - Tablet */
+      @media (max-width: 992px) {
+        .about-bronx {
+          flex-direction: column;
+        }
+        .content {
+          padding: 60px 40px;
+          text-align: center;
+        }
+        .content p {
+          margin: 0 auto 20px;
+        }
+        .image {
+          height: 400px;
+        }
+      } /* Responsive - Mobile */
+      @media (max-width: 576px) {
+        .content h1 {
+          font-size: 32px;
+        }
+        .content {
+          padding: 40px 20px;
+        }
+      } /* ================= TOP BUTTON ================= */
+      .top-btn {
+        display: flex;
+        justify-content: center;
+        padding: 40px 0;
+        background: #fff;
+      } /* ===== RESET ===== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      body {
+        background: #000;
+        color: #fff;
+      } /* ===== CLASSES SECTION ===== */
+      .classes-section {
+        display: flex;
+        min-height: 100vh;
+        background: #111;
+      } /* LEFT IMAGE */
+      .classes-image {
+        flex: 1;
+        background: url("https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=656,h=900,fit=crop/bronxltdlm/woman-lifting-barbell-m57zVrgrrLSW97Vy.jpg")
+          center / cover no-repeat;
+      } /* RIGHT CONTENT */
+      .classes-content {
+        flex: 1;
+        padding: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .classes-content h1 {
+        font-size: 48px;
+        margin-bottom: 25px;
+      }
+      .classes-content p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #ccc;
+        margin-bottom: 20px;
+      } /* BUTTON */
+      .btn {
+        width: fit-content;
+        padding: 14px 35px;
+        background: red;
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        letter-spacing: 1px;
+        margin-top: 20px;
+        transition: 0.3s;
+      }
+      .btn:hover {
+        background: #ff2a2a;
+      } /* ===== RESPONSIVE ===== */
+      @media (max-width: 992px) {
+        .classes-content {
+          padding: 50px;
+        }
+        .classes-content h1 {
+          font-size: 38px;
+        }
+      }
+      @media (max-width: 768px) {
+        .classes-section {
+          flex-direction: column;
+        }
+        .classes-image {
+          height: 350px;
+        }
+        .classes-content {
+          padding: 40px 25px;
+          text-align: center;
+          align-items: center;
+        }
+        .classes-content h1 {
+          font-size: 34px;
+        }
+      } /* ===== RESET ===== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      } /* ===== CTA SECTION ===== */
+      .cta-section {
+        min-height: 100vh;
+        background: #fff;
+        display: flex;
+        align-items: center;
+      } /* CONTENT */
+      .cta-content {
+        padding-left: 150px;
+      } /* HEADING */
+      .cta-content h1 {
+        font-size: 48px;
+        font-weight: 900;
+        letter-spacing: 1px;
+        color: #000;
+        margin-bottom: 35px;
+      } /* BUTTON */
+      .cta-btn {
+        display: inline-block;
+        padding: 18px 45px;
+        background: red;
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        letter-spacing: 1px;
+        transition: 0.3s;
+      }
+      .cta-btn:hover {
+        background: #ff2a2a;
+      } /* ===== RESPONSIVE ===== */
+      @media (max-width: 992px) {
+        .cta-content {
+          padding-left: 80px;
+        }
+        .cta-content h1 {
+          font-size: 38px;
+        }
+      }
+      @media (max-width: 600px) {
+        .cta-section {
+          justify-content: center;
+          text-align: center;
+        }
+        .cta-content {
+          padding-left: 0;
+        }
+        .cta-content h1 {
+          font-size: 32px;
+        }
+      } /* ===== RESET ===== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      } /* ===== FOOTER ===== */
+      .footer {
+        background: #000;
+        color: #fff;
+        padding: 100px 150px;
+      } /* CONTAINER */
+      .footer-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      } /* BOX */
+      .footer-box h3 {
+        font-size: 20px;
+        font-weight: 900;
+        margin-bottom: 20px;
+      }
+      .footer-box p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #ddd;
+        margin-bottom: 8px;
+      } /* SOCIAL ICONS */
+      .social-icons {
+        margin-top: 40px;
+      }
+      .social-icons a {
+        color: #fff;
+        font-size: 20px;
+        margin-right: 25px;
+        transition: 0.3s;
+      }
+      .social-icons a:hover {
+        color: red;
+      } /* ===== RESPONSIVE ===== */
+      @media (max-width: 992px) {
+        .footer {
+          padding: 80px;
+        }
+      }
+      @media (max-width: 768px) {
+        .footer-container {
+          flex-direction: column;
+          gap: 60px;
+        }
+        .footer {
+          padding: 60px 30px;
+        }
+      }
+
+      /* ================= MOBILE NAVBAR ================= */
+
+/* Hide checkbox */
+#menu-toggle {
+  display: none;
+}
+
+/* Hamburger icon */
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.menu-icon span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+}
+
+/* Tablet & Mobile */
+@media (max-width: 992px) {
+  .menu-icon {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #000;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0;
+  }
+
+  .nav-links a {
+    margin: 15px 0;
+    font-size: 16px;
+  }
+
+  /* Show menu when checked */
+  #menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+
+
+
+
+
+
